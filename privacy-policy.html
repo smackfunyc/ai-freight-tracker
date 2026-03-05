@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – AI Freight Rate Tracker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a2333;
+      background: #f7f9fc;
+      padding: 40px 20px 80px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+      padding: 48px 56px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e8f4fd;
+      color: #0066aa;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #0a1628;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #6b7c93;
+      margin-bottom: 36px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #e8edf3;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0a1628;
+      margin-top: 36px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #3d4f63;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      margin: 10px 0 14px 20px;
+      color: #3d4f63;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #f0faf4;
+      border-left: 4px solid #00a854;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #1a4a2e;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: #f5f8ff;
+      border: 1px solid #d0dff5;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 36px;
+    }
+
+    .contact-box h2 {
+      margin-top: 0;
+    }
+
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid #e8edf3;
+      font-size: 13px;
+      color: #9aabb8;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="badge">🚢 Chrome Extension</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">AI Freight Rate Tracker &nbsp;·&nbsp; Last updated: March 2026</p>
+
+    <div class="highlight-box">
+      <p>✅ AI Freight Rate Tracker does not collect, transmit, or share any personal data or browsing data — ever. Everything stays on your device.</p>
+    </div>
+
+    <h2>What Data We Collect</h2>
+    <p>We collect no data. AI Freight Rate Tracker operates entirely within your browser. The extension does not have a backend server, does not make API calls to any external service, and does not send any information about you or your browsing activity anywhere.</p>
+
+    <h2>What Is Stored Locally</h2>
+    <p>The following information is saved locally on your device using Chrome's built-in <code>chrome.storage.local</code> API. This data never leaves your browser:</p>
+    <ul>
+      <li>URLs you have chosen to track</li>
+      <li>Labels and alert thresholds you have configured for each route</li>
+      <li>Rate snapshots captured from tracked pages</li>
+      <li>Alert history (rate change notifications you have received)</li>
+      <li>Extension settings (check interval, notification preferences)</li>
+    </ul>
+    <p>You can clear this data at any time by removing tracked routes within the extension or by uninstalling the extension entirely.</p>
+
+    <h2>How We Access Web Pages</h2>
+    <p>AI Freight Rate Tracker requests access to web pages solely to detect price and rate elements on URLs that <strong>you have explicitly chosen to track</strong>. The extension:</p>
+    <ul>
+      <li>Only reads page content on URLs you have added to your tracking list</li>
+      <li>Does not monitor, log, or transmit your general browsing activity</li>
+      <li>Does not read page content on any site you have not actively chosen to track</li>
+      <li>Does not use cookies or fingerprinting of any kind</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>The extension does not integrate with any third-party analytics, advertising, or data collection services. No SDKs, trackers, or telemetry libraries are included.</p>
+    <p>The extension loads font styles from Google Fonts (fonts.googleapis.com) solely for display purposes. This is a standard stylesheet request and does not involve any personal data.</p>
+
+    <h2>Permissions</h2>
+    <p>AI Freight Rate Tracker requests the following Chrome permissions, each used strictly for core functionality:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your tracked routes and settings locally on your device</li>
+      <li><strong>alarms</strong> — to schedule periodic checks of your tracked freight rate pages</li>
+      <li><strong>notifications</strong> — to alert you when a tracked rate changes</li>
+      <li><strong>tabs</strong> — to read the current tab's URL when you click Track, so you don't have to copy it manually</li>
+      <li><strong>scripting / activeTab</strong> — to power the element picker tool and capture rate snapshots from pages you choose to track</li>
+      <li><strong>host permissions (&lt;all_urls&gt;)</strong> — required because freight rates are published across hundreds of different carrier portals; the extension cannot predict which sites you will choose to monitor</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>AI Freight Rate Tracker is a professional tool intended for use by freight forwarders, importers, exporters, and logistics teams. It is not directed at children under the age of 13 and does not knowingly collect any information from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we ever introduce features that involve data collection (such as cloud sync or email notifications in a future Pro version), this privacy policy will be updated before those features are released, and users will be notified via an extension update.</p>
+
+    <div class="contact-box">
+      <h2>Contact</h2>
+      <p>If you have any questions about this privacy policy or how the extension handles data, please contact us at:</p>
+      <p><a href="mailto:info@beyondlogix.com">info@beyondlogix.com</a></p>
+    </div>
+
+    <div class="footer">
+      <span>AI Freight Rate Tracker · Beyond Logix</span>
+      <span>Last updated: March 2026</span>
+    </div>
+
+  </div>
+</body>
+</html>
